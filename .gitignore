@@ -1,0 +1,13 @@
+# Dependencies
+node_modules/
+
+# Production build
+dist/
+
+# Vite build cache & local setup
+.vite/
+*.local
+
+# Zip & temporary files
+*.zip
+.DS_Store
